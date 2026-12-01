@@ -1,0 +1,4 @@
+# LM Performance
+Static HTML, CSS and JavaScript. No dependencies or Python. Upload this folder to a Git repository and import it in Vercel. Select Other framework, no build command, output directory `.`. Alternatively run `npx vercel --prod` from this folder. Existing domain DNS can be switched after preview approval.
+
+Six pages, responsive menu, animated hero, scroll reveals, gallery filters and modal, WhatsApp enquiry form. No payment or shop backend: the public source did not provide a product catalogue. No enquiry is stored on a server. Existing public image URLs are used because the build environment could not download them; for independence, obtain approved originals, save them locally and replace URLs in build.js, style.css and app.js, then run `node build.js`. Verify photo captions, rights, workshop details and contact functionality before launch. Run `node build.js` only when editing shared page content. No analytics or tracking scripts included.
